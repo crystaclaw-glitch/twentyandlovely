@@ -66,4 +66,8 @@ html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Cormoran
 .slide[data-i="1"],.slide[data-i="2"]{justify-content:safe center;overflow-y:auto}
 .slide[data-i="1"]>*,.slide[data-i="2"]>*{flex-shrink:0}
 .slide[data-i="2"] .wm{font-size:clamp(14px,4vw,18px)}
-.slide[data-i="2"]:has(.wm.show) .side{display:none}
+.slide[data-i="2"]:has(.wm.show) .side{display:none}/* bingkai mengikuti bentuk asli foto (tidak di-crop) */
+.cut{border-radius:12px}.cut img{aspect-ratio:auto;height:auto;border-radius:8px}
+.pg{align-items:center}
+.pf{aspect-ratio:auto;max-height:none;width:fit-content;height:auto;margin:auto}
+.pf img{position:static;display:block;width:auto;height:auto;max-width:calc(min(360px,100vw - 36px)/2 - 21px);max-height:18dvh;object-fit:contain}
